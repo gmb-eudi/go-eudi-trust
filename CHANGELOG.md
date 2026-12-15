@@ -3,6 +3,12 @@
 Notable changes to this library, newest first. Versions are git tags; this file is written
 for whoever bumps the dependency.
 
+## v0.1.5
+
+**Requires Go 1.27.5** (was 1.27.4), so a consumer on an older toolchain will not build this version. No source
+change: `github.com/gmb-eudi/go-eudi-crypto` v0.0.11, which brings `lestrrat-go/jwx/v3` v3.5.1 (see its entry), with
+the remaining dependency graph refreshed.
+
 ## v0.1.4
 
 **Requires Go 1.27.4** (was 1.27.2), so a consumer on an older toolchain will not build this version. No source change: every exported symbol, signature and behaviour is as in v0.1.3.
